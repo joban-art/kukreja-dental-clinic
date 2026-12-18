@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kukreja Dental Clinic — Implants, Veneers &amp; Invisalign, Model Town Extension Ludhiana</title>
+<meta name="description" content="Kukreja Dental Clinic, Model Town Extension, Ludhiana. Dental implants, porcelain veneers, Invisalign and smile design. Rated 4.8 from 212 Google reviews. Call +91 81465 60555.">
+<style>
+  :root{
+    --noir:#0E0F11;
+    --noir-2:#16181B;
+    --noir-3:#1F2226;
+    --bone:#F6F3EE;
+    --bone-2:#EBE5DB;
+    --gold:#C0A265;
+    --gold-soft:#D9C394;
+    --grey:#8A9099;
+    --line:rgba(255,255,255,.11);
+    --line-dark:#DAD3C7;
+    --serif:Georgia,'Times New Roman','Iowan Old Style',serif;
+    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--bone);color:var(--noir);line-height:1.65;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 26px}
+  .serif{font-family:var(--serif);font-weight:400;letter-spacing:-.015em}
+
+  .demo-bar{background:var(--gold);color:#241C08;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;text-align:center;padding:8px 16px}
+
+  /* nav on dark */
+  header{position:absolute;top:33px;left:0;right:0;z-index:60}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:82px;border-bottom:1px solid var(--line)}
+  .logo{display:flex;align-items:baseline;gap:12px;color:#fff}
+  .logo b{font-family:var(--serif);font-size:23px;letter-spacing:.01em;font-weight:400}
+  .logo i{font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-soft)}
+  .nav nav{display:flex;gap:32px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#B9BEC4}
+  .nav nav a:hover{color:#fff}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:12px;font-weight:800;
+    letter-spacing:.12em;text-transform:uppercase;padding:14px 26px;border:1px solid var(--gold);
+    color:var(--gold-soft);transition:.18s;cursor:pointer;white-space:nowrap;background:transparent;
+  }
+  .btn:hover{background:var(--gold);color:#1A1408}
+  .btn-fill{background:var(--gold);color:#1A1408;border-color:var(--gold)}
+  .btn-fill:hover{background:var(--gold-soft);border-color:var(--gold-soft)}
+  .btn-dark{border-color:var(--noir);color:var(--noir)}
+  .btn-dark:hover{background:var(--noir);color:var(--bone)}
+
+  /* hero */
+  .hero{background:var(--noir);color:#fff;padding:190px 0 0;position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;width:640px;height:640px;right:-180px;top:-140px;border-radius:50%;
+    background:radial-gradient(circle,rgba(192,162,101,.16),transparent 68%);pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:60px;align-items:end;position:relative}
+  .kicker{font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+  h1{font-family:var(--serif);font-size:clamp(38px,5.4vw,68px);line-height:1.04;letter-spacing:-.02em;font-weight:400}
+  h1 em{font-style:italic;color:var(--gold-soft)}
+  .hero p.lede{color:#B4BABF;font-size:17px;margin-top:24px;max-width:46ch}
+  .hero .btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .hero-facts{display:flex;gap:34px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line);flex-wrap:wrap}
+  .hero-facts div{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#7F868D}
+  .hero-facts strong{display:block;font-family:var(--serif);font-size:26px;letter-spacing:0;color:#fff;text-transform:none;font-weight:400;margin-bottom:2px}
+  .hero-pic{position:relative;margin-bottom:-1px}
+  .hero-pic img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
+  .hero-pic .stamp{
+    position:absolute;left:-26px;top:26px;background:var(--bone);color:var(--noir);padding:16px 20px;
+    font-size:10.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;line-height:1.6;
+  }
+  .hero-pic .stamp span{display:block;font-family:var(--serif);font-size:22px;letter-spacing:0;text-transform:none;color:var(--gold);margin-top:2px}
+
+  /* marquee band */
+  .band{background:var(--gold);color:#221B0A;padding:14px 0;overflow:hidden;white-space:nowrap}
+  .band .track{display:inline-flex;gap:44px;font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;animation:slide 34s linear infinite}
+  .band .track span{display:inline-flex;align-items:center;gap:44px}
+  .band .track span::after{content:"◆";font-size:8px;opacity:.5}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  section{padding:96px 0}
+  .head{max-width:620px;margin-bottom:52px}
+  .head .kicker{color:#A8874A}
+  h2{font-family:var(--serif);font-size:clamp(28px,3.6vw,44px);line-height:1.14;font-weight:400;letter-spacing:-.02em}
+  .head p{color:#5C636A;margin-top:16px;font-size:16.5px}
+
+  /* treatment list */
+  .treat{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line-dark)}
+  .t{padding:34px 30px 34px 0;border-bottom:1px solid var(--line-dark);border-right:1px solid var(--line-dark);position:relative;transition:.2s}
+  .t:nth-child(even){padding-left:30px;padding-right:0;border-right:0}
+  .t:hover{background:#fff}
+  .t .n{font-size:10.5px;font-weight:800;letter-spacing:.2em;color:#A8874A;margin-bottom:12px}
+  .t h3{font-family:var(--serif);font-size:23px;font-weight:400;letter-spacing:-.01em;margin-bottom:9px}
+  .t p{font-size:14.5px;color:#5C636A}
+  .t .mk{display:inline-block;margin-top:14px;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--noir);border-bottom:1px solid var(--gold);padding-bottom:2px}
+
+  /* process on dark */
+  .process{background:var(--noir-2);color:#fff}
+  .process .head .kicker{color:var(--gold)}
+  .process h2{color:#fff}
+  .process .head p{color:#9AA1A8}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+  .step{padding:32px 26px 0 0;border-right:1px solid var(--line)}
+  .step:last-child{border-right:0}
+  .step:nth-child(n+2){padding-left:26px}
+  .step .n{font-family:var(--serif);font-size:40px;color:var(--gold);line-height:1;margin-bottom:16px}
+  .step h3{font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+  .step p{font-size:14px;color:#9AA1A8}
+
+  /* split */
+  .split{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+  .split .pic{position:relative}
+  .split .pic img{width:100%;aspect-ratio:4/4.6;object-fit:cover}
+  .split .pic::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}
+  .split ul{list-style:none;margin-top:28px;display:grid;gap:18px}
+  .split li{display:grid;grid-template-columns:20px 1fr;gap:14px;font-size:15px;color:#5C636A}
+  .split li::before{content:"";width:20px;height:1px;background:var(--gold);margin-top:12px}
+  .split li b{display:block;color:var(--noir);font-size:15.5px;font-weight:700;margin-bottom:2px}
+
+  /* quote block */
+  .quotes{background:var(--noir-3);color:#fff;text-align:center}
+  .quotes .mark{font-family:var(--serif);font-size:64px;color:var(--gold);line-height:.6;margin-bottom:26px}
+  .qwrap{max-width:900px;margin:0 auto}
+  .q{display:none}
+  .q.on{display:block}
+  .q blockquote{font-family:var(--serif);font-size:clamp(20px,2.6vw,31px);line-height:1.42;letter-spacing:-.01em;color:#EFEBE4}
+  .q cite{display:block;margin-top:26px;font-style:normal;font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft)}
+  .qdots{display:flex;gap:10px;justify-content:center;margin-top:36px}
+  .qdots button{width:34px;height:2px;background:rgba(255,255,255,.22);border:0;cursor:pointer;padding:0;transition:.2s}
+  .qdots button.on{background:var(--gold)}
+
+  /* booking */
+  .booking{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .form{background:#fff;border:1px solid var(--line-dark);padding:38px}
+  .f{margin-bottom:16px}
+  .f label{display:block;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#7A8087;margin-bottom:7px}
+  .f input,.f select,.f textarea{
+    width:100%;padding:13px 14px;border:1px solid var(--line-dark);background:var(--bone);font:inherit;font-size:15px;color:var(--noir);
+  }
+  .f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--gold);background:#fff}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form .btn{width:100%;margin-top:8px;padding:16px}
+  .fine{font-size:11.5px;color:#8A9099;text-align:center;margin-top:14px;letter-spacing:.02em}
+  .info{list-style:none;display:grid;gap:28px}
+  .info li{border-bottom:1px solid var(--line-dark);padding-bottom:22px}
+  .info li:last-child{border-bottom:0}
+  .info strong{display:block;font-size:10.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#A8874A;margin-bottom:8px}
+  .info span,.info a{font-family:var(--serif);font-size:19px;line-height:1.45;letter-spacing:-.01em}
+  .info a:hover{color:#A8874A}
+  .info em{font-style:normal;font-family:var(--sans);font-size:14.5px;color:#5C636A;display:block;margin-top:6px}
+
+  footer{background:var(--noir);color:#8A9099;padding:64px 0 32px;font-size:14px}
+  .fg{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:44px;padding-bottom:38px;border-bottom:1px solid var(--line)}
+  footer .logo b{color:#fff;font-size:20px}
+  footer h4{color:#fff;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
+  footer ul{list-style:none;display:grid;gap:9px}
+  footer a:hover{color:var(--gold-soft)}
+  .fb{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding-top:24px;font-size:11.5px;letter-spacing:.06em;color:#6B7178}
+
+  .wa{
+    position:fixed;right:22px;bottom:22px;z-index:70;width:56px;height:56px;border-radius:50%;
+    background:#25D366;display:grid;place-items:center;box-shadow:0 18px 34px -12px rgba(37,211,102,.95);transition:transform .16s;
+  }
+  .wa:hover{transform:scale(1.06)}
+
+  @media(max-width:940px){
+    header{position:sticky;top:0;background:var(--noir);padding:0}
+    .hero{padding-top:56px}
+    .hero-grid,.split,.booking{grid-template-columns:1fr;gap:44px}
+    .nav nav{display:none}
+    .hero-pic .stamp{left:auto;right:16px;top:16px;padding:12px 15px}
+    .steps{grid-template-columns:1fr 1fr}
+    .step{border-right:0;padding:26px 0 0 0!important}
+    .step:nth-child(odd){border-right:1px solid var(--line);padding-right:22px!important}
+    .step:nth-child(even){padding-left:22px!important}
+    .treat{grid-template-columns:1fr}
+    .t,.t:nth-child(even){padding:28px 0;border-right:0}
+    .fg{grid-template-columns:1fr;gap:30px}
+    section{padding:66px 0}
+    .split .pic::after{inset:14px -12px -12px 14px}
+  }
+  @media(max-width:600px){
+    .two{grid-template-columns:1fr}
+    .form{padding:26px}
+    .hero-facts{gap:24px}
+    .nav .btn{display:none}
+    .hero-pic img{aspect-ratio:1/1}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Demo preview &middot; prepared for Kukreja Dental Clinic &middot; not yet published</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><b>Kukreja</b><i>Dental Clinic</i></a>
+    <nav>
+      <a href="#treatments">Treatments</a>
+      <a href="#process">Process</a>
+      <a href="#results">Results</a>
+      <a href="#book">Contact</a>
+    </nav>
+    <a class="btn" href="tel:+918146560555">+91 81465 60555</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Model Town Extension · Ludhiana</p>
+        <h1 class="serif">Dentistry that looks <em>considered.</em></h1>
+        <p class="lede">Implants, porcelain veneers and Invisalign, planned around your face and not just your teeth. Two hundred and twelve reviews, and a waiting list built on referrals.</p>
+        <div class="btn-row">
+          <a class="btn btn-fill" href="#book">Request a consultation</a>
+          <a class="btn" href="https://wa.me/918146560555?text=Hi%20Kukreja%20Dental%20Clinic%2C%20I%27d%20like%20to%20enquire%20about%20a%20consultation." target="_blank" rel="noopener">WhatsApp us</a>
+        </div>
+        <div class="hero-facts">
+          <div><strong>4.8</strong>Google rating</div>
+          <div><strong>212</strong>Patient reviews</div>
+          <div><strong>Invisalign</strong>Certified provider</div>
+        </div>
+      </div>
+      <div class="hero-pic">
+        <img src="https://media.base44.com/images/public/6b24c13725b7bb264545a6e1/66c14e81b725af1f760e986cbaec1f05_generated_image.png" alt="Cosmetic dentistry at Kukreja Dental Clinic">
+        <div class="stamp">Consultations by appointment<span>Model Town Ext.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="track">
+      <span>Dental implants</span><span>Porcelain veneers</span><span>Invisalign</span><span>Smile design</span><span>Full-mouth rehabilitation</span><span>Teeth whitening</span>
+      <span>Dental implants</span><span>Porcelain veneers</span><span>Invisalign</span><span>Smile design</span><span>Full-mouth rehabilitation</span><span>Teeth whitening</span>
+    </div>
+  </div>
+
+  <section id="treatments">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">Treatments</p>
+        <h2 class="serif">A small number of things, done exceptionally well.</h2>
+        <p>We don't do everything. We focus on the work that changes how a smile looks and how it functions, and we refer out the rest.</p>
+      </div>
+      <div class="treat">
+        <article class="t">
+          <div class="n">01</div>
+          <h3>Porcelain veneers</h3>
+          <p>Hand-layered ceramic matched to your natural enamel, shaped to suit your face rather than a template. Minimally prepared wherever the case allows.</p>
+          <span class="mk">Smile design</span>
+        </article>
+        <article class="t">
+          <div class="n">02</div>
+          <h3>Dental implants</h3>
+          <p>Single units through to full-arch reconstruction, with CBCT-guided planning so the implant sits where the bone and the bite want it.</p>
+          <span class="mk">Long-term restoration</span>
+        </article>
+        <article class="t">
+          <div class="n">03</div>
+          <h3>Invisalign &amp; clear aligners</h3>
+          <p>Discreet alignment for adults who don't want fixed braces at work. Digital simulation shows the finished position before you begin.</p>
+          <span class="mk">Adults &amp; teens</span>
+        </article>
+        <article class="t">
+          <div class="n">04</div>
+          <h3>Full-mouth rehabilitation</h3>
+          <p>Where wear, missing teeth and bite collapse need rebuilding together. Sequenced in phases with a written plan at each stage.</p>
+          <span class="mk">Complex cases</span>
+        </article>
+        <article class="t">
+          <div class="n">05</div>
+          <h3>Composite bonding</h3>
+          <p>Edge repair, closing small gaps and reshaping teeth in a single sitting, with no drilling in most cases.</p>
+          <span class="mk">Same-day</span>
+        </article>
+        <article class="t">
+          <div class="n">06</div>
+          <h3>Professional whitening</h3>
+          <p>Custom-tray whitening calibrated to your sensitivity, plus in-chair sessions ahead of an event.</p>
+          <span class="mk">Before an occasion</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">The process</p>
+        <h2 class="serif">Four appointments from first look to final fit.</h2>
+        <p style="color:#9AA1A8">Most cosmetic cases follow the same path. Complex cases add a planning stage, never a surprise.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="n">01</div>
+          <h3>Consultation</h3>
+          <p>Photographs, examination and an honest conversation about what's achievable and what isn't.</p>
+        </div>
+        <div class="step">
+          <div class="n">02</div>
+          <h3>Digital plan</h3>
+          <p>Scans and a simulation of the proposed result. You approve the shape before anything is made.</p>
+        </div>
+        <div class="step">
+          <div class="n">03</div>
+          <h3>Treatment</h3>
+          <p>Prepared, fitted and refined, usually across two or three visits with temporary work in between.</p>
+        </div>
+        <div class="step">
+          <div class="n">04</div>
+          <h3>Review</h3>
+          <p>A check at two weeks and again at six months, plus hygiene guidance to keep the result.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div class="pic">
+        <img src="https://media.base44.com/images/public/6b24c13725b7bb264545a6e1/720920706c7aa5fcf816f5b433be5079_generated_image.png" alt="Treatment room at Kukreja Dental Clinic">
+      </div>
+      <div>
+        <p class="kicker">Why this clinic</p>
+        <h2 class="serif">Two hundred patients have written about it. The reasons repeat.</h2>
+        <ul>
+          <li><b>Planning before drilling.</b>Nothing is prepared until you've seen the simulation and agreed the shape.</li>
+          <li><b>Conservative by default.</b>If a filling will do the job of a crown, you'll be told that.</li>
+          <li><b>One clinician throughout.</b>No being handed between associates halfway through a case.</li>
+          <li><b>Written costs.</b>The estimate you leave with is the invoice you get, barring a clinical change you approve.</li>
+          <li><b>Discreet scheduling.</b>Early and late slots for patients who can't take time off work.</li>
+        </ul>
+        <div class="btn-row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:32px">
+          <a class="btn btn-dark" href="#book">Request a consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quotes" id="results">
+    <div class="wrap qwrap">
+      <div class="mark serif">”</div>
+      <div class="q on">
+        <blockquote>“I'd been self-conscious about my front teeth for fifteen years. They showed me the simulation, changed two things I asked about, and the result looks like my teeth, just better. Nobody has guessed.”</blockquote>
+        <cite>— Simran B. · Model Town Extension</cite>
+      </div>
+      <div class="q">
+        <blockquote>“Three clinics told me I needed a bridge. Here they explained why an implant was the better long-term option and what it would actually cost. Eighteen months on, no issues.”</blockquote>
+        <cite>— Rohit V. · Sarabha Nagar</cite>
+      </div>
+      <div class="q">
+        <blockquote>“Invisalign through work meetings and client dinners, and nobody noticed. The trays were ready when they said they'd be ready, every single time.”</blockquote>
+        <cite>— Ankita G. · Civil Lines</cite>
+      </div>
+      <div class="qdots">
+        <button class="on" onclick="showQ(0)" aria-label="Review 1"></button>
+        <button onclick="showQ(1)" aria-label="Review 2"></button>
+        <button onclick="showQ(2)" aria-label="Review 3"></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="wrap booking">
+      <div>
+        <p class="kicker">Appointments</p>
+        <h2 class="serif">Request a consultation.</h2>
+        <p class="head" style="margin:16px 0 0">Send your details and the clinic will confirm a time by call or WhatsApp, usually within the day.</p>
+        <ul class="info" style="margin-top:38px">
+          <li>
+            <strong>The clinic</strong>
+            <span>602-A, Krishna Mandir Road<br>Behind New Krishna Mandir, Nehru Nagar<br>Model Town Extension, Ludhiana 141002</span>
+          </li>
+          <li>
+            <strong>Telephone &amp; WhatsApp</strong>
+            <a href="tel:+918146560555">+91 81465 60555</a>
+          </li>
+          <li>
+            <strong>Hours</strong>
+            <span>Monday to Saturday</span>
+            <em>Closes 8:30 pm · Evening slots available · Sunday closed</em>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form" onsubmit="return go(event)">
+        <div class="f">
+          <label for="n">Name</label>
+          <input id="n" name="n" type="text" placeholder="Full name" required>
+        </div>
+        <div class="two">
+          <div class="f">
+            <label for="p">Phone</label>
+            <input id="p" name="p" type="tel" placeholder="10-digit mobile" required>
+          </div>
+          <div class="f">
+            <label for="d">Preferred date</label>
+            <input id="d" name="d" type="date">
+          </div>
+        </div>
+        <div class="f">
+          <label for="s">Enquiry</label>
+          <select id="s" name="s">
+            <option>Consultation / opinion</option>
+            <option>Porcelain veneers</option>
+            <option>Dental implant</option>
+            <option>Invisalign / clear aligners</option>
+            <option>Full-mouth rehabilitation</option>
+            <option>Composite bonding</option>
+            <option>Teeth whitening</option>
+          </select>
+        </div>
+        <div class="f">
+          <label for="m">Anything else?</label>
+          <textarea id="m" name="m" rows="3" placeholder="Tell us briefly what you'd like to change"></textarea>
+        </div>
+        <button class="btn btn-fill" type="submit">Send on WhatsApp</button>
+        <p class="fine">Opens WhatsApp with your details ready to send. Nothing is stored on this page.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <div class="logo" style="margin-bottom:16px"><b>Kukreja</b><i>Dental Clinic</i></div>
+        <p style="max-width:36ch">Implants, porcelain veneers and Invisalign in Model Town Extension, Ludhiana. Rated 4.8 from 212 Google reviews.</p>
+      </div>
+      <div>
+        <h4>Clinic</h4>
+        <ul>
+          <li>602-A, Krishna Mandir Road</li>
+          <li>Behind New Krishna Mandir</li>
+          <li>Model Town Extension, Ludhiana 141002</li>
+          <li><a href="tel:+918146560555">+91 81465 60555</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon – Sat: until 8:30 pm</li>
+          <li>Sunday: closed</li>
+          <li><a href="https://wa.me/918146560555" target="_blank" rel="noopener">Message on WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fb">
+      <span>© <span id="yr">2026</span> Kukreja Dental Clinic. All rights reserved.</span>
+      <span>Demo site · design concept, not yet published</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/918146560555?text=Hi%20Kukreja%20Dental%20Clinic%2C%20I%27d%20like%20to%20enquire%20about%20a%20consultation." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="29" height="29" viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.84 9.84 0 0 0 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84S17.47 2 12.04 2zm5.76 14.06c-.24.68-1.42 1.32-1.96 1.36-.5.04-.98.22-3.32-.7-2.82-1.12-4.6-4.02-4.74-4.2-.14-.18-1.12-1.5-1.12-2.86 0-1.36.72-2.02.96-2.3.24-.28.52-.34.7-.34.18 0 .36 0 .52.02.16.02.4-.06.62.48.22.54.76 1.86.82 1.98.06.12.1.26.02.42-.08.16-.16.26-.32.4-.16.14-.34.32-.24.5.1.18.46.76 1 1.24.68.6 1.26.8 1.44.88.18.08.28.06.4-.06.12-.14.46-.54.58-.72.12-.18.24-.14.4-.08.16.06 1.06.5 1.24.6.18.1.3.14.34.22.04.08.04.5-.2 1.18z"/></svg>
+</a>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  var qs = document.querySelectorAll('.q');
+  var ds = document.querySelectorAll('.qdots button');
+  function showQ(i){
+    qs.forEach(function(q,j){ q.classList.toggle('on', i===j); });
+    ds.forEach(function(d,j){ d.classList.toggle('on', i===j); });
+  }
+  ds.forEach(function(d,i){ d.addEventListener('click', function(){ showQ(i); }); });
+  var cur = 0;
+  setInterval(function(){ cur = (cur+1)%qs.length; showQ(cur); }, 7000);
+
+  function go(e){
+    e.preventDefault();
+    var f=e.target;
+    var t="Hi Kukreja Dental Clinic, I'd like to request a consultation.%0A%0A"+
+      "Name: "+encodeURIComponent(f.n.value)+"%0A"+
+      "Phone: "+encodeURIComponent(f.p.value)+"%0A"+
+      "Enquiry: "+encodeURIComponent(f.s.value)+
+      (f.d.value?"%0APreferred date: "+encodeURIComponent(f.d.value):"")+
+      (f.m.value?"%0ANotes: "+encodeURIComponent(f.m.value):"");
+    window.open("https://wa.me/918146560555?text="+t,"_blank");
+    return false;
+  }
+</script>
+</body>
+</html>
